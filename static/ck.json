@@ -1,0 +1,15 @@
+{
+	"slug": "pog",
+	"name": "P.O.G",
+	"version": "1.0.0",
+	"blurb": "A book in progress mixing memoir, geometry and dreams, with chapter lists, notebook extracts, critique notes, printing details and publisher research.",
+	"repo": "wolfwdavid/ck-pog",
+	"live": "https://wolfwdavid.github.io/ck-pog/",
+	"data": {
+		"kind": "collection",
+		"notes": 36,
+		"images": 0,
+		"documents": 0,
+		"media": 0
+	}
+}
